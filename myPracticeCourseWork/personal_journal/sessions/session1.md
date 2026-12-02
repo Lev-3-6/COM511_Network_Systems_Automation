@@ -30,7 +30,10 @@ How could automated installation help Sirius Cybernetics Corporation when settin
 
 ## Exercises and results
 #### Exercise 1.1 – GitHub setup
-- login into my GitHub account and forked the practical repository.
+
+<img width="756" height="242" alt="image" src="https://github.com/user-attachments/assets/1ef95f24-15be-4504-b902-7742b4c84a43" />
+Figure 1. logged into my GitHub account and forked the practical repository.
+
 - Used my personal repository to keep track of my practical work.
 
 #### Exercise 1.2 – Virtualisation and Vagrant
