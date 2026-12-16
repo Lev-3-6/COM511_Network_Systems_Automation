@@ -74,6 +74,7 @@ Result:
 
 The OPNsense firewall and OpenVPN server were configured successfully.
 
+<img width="781" height="357" alt="Screenshot 2026-12-15 225921" src="https://github.com/user-attachments/assets/dd6f7591-071a-4dc3-8d9d-4d8db1609b47" />
 The VPN client connected successfully, and OpenVPN Connect displayed the status Securely Connected. The traffic graph showed activity, and a ping test to the OPNsense LAN address 192.168.56.56 was successful.
 
 This demonstrated that a remote client could establish an authenticated VPN connection to the internal network.
