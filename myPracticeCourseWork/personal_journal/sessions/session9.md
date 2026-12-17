@@ -68,7 +68,7 @@ Exercise 9.1 – Configuring OPNsense and OpenVPN
 <img width="490" height="842" alt="Screenshot 2026-12-15 225810" src="https://github.com/user-attachments/assets/3c0c5dc7-6b75-4f61-95ab-1d57c2790e58" />
 - Imported the client configuration into OpenVPN Connect.
 
-<img width="490" height="842" alt="Screenshot 2026-12-15 225810" src="https://github.com/user-attachments/assets/4b429c22-2f21-4c7d-bb13-67300c1f833c" />
+<img width="487" height="838" alt="Screenshot 2026-12-15 225742" src="https://github.com/user-attachments/assets/b089832a-2867-4bb6-a650-e4730dd4863d" />
 - Connected to the VPN and checked the connection status.
 Result:
 
